@@ -1,12 +1,13 @@
 [project]
 name = "studybuddy"
 version = "0.1.0"
-description = "Add your description here"
+description = "Microlearning assistant for summaries, bullets, and flashcards"
 readme = "README.md"
 requires-python = ">=3.11"
+
 dependencies = [
     "chainlit>=2.6.0",
-    "openai-agents>=0.1.0",
+    "openai-agents==0.1.0",
     "pandas>=2.3.0",
     "pymupdf>=1.26.3",
     "python-docx>=1.2.0",
@@ -15,3 +16,7 @@ dependencies = [
     "rich>=14.0.0",
     "fpdf>=1.7.2",
 ]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
